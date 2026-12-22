@@ -19,6 +19,12 @@ The first-proof claim for Bala’s twelve Apéry congruences was withdrawn. Read
 | [Higher Legendre towers · full precision](https://github.com/laurits-rognerud/legendre-towers) | [PDF](https://github.com/laurits-rognerud/legendre-towers/blob/main/legendre_towers.pdf) · [TeX](https://github.com/laurits-rognerud/legendre-towers/blob/main/legendre_towers.tex) · [Checks](https://github.com/laurits-rognerud/legendre-towers/blob/main/check_legendre_towers.py) |
 | [Leading defect in higher towers · preliminary note](https://github.com/laurits-rognerud/bala-apery-supercongruences) | [PDF](https://github.com/laurits-rognerud/bala-apery-supercongruences/blob/main/legendre-and-apery/bala_higher_levels.pdf) · [TeX](https://github.com/laurits-rognerud/bala-apery-supercongruences/blob/main/legendre-and-apery/bala_higher_levels.tex) |
 
+## Spectral geometry
+
+| Topic | Paper and supporting files |
+| :--- | :--- |
+| [The first clamped-plate eigenvalue of a rectangle](https://github.com/laurits-rognerud/clamped-rectangles) | [PDF · v2](https://github.com/laurits-rognerud/clamped-rectangles/blob/main/Clamped-Rectangles-v2.pdf) · [TeX](https://github.com/laurits-rognerud/clamped-rectangles/blob/main/Clamped-Rectangles-v2.tex) · [Checks](https://github.com/laurits-rognerud/clamped-rectangles/blob/main/verify.py) |
+
 ## Graph theory and discrete geometry
 
 | Topic | Paper and supporting files |
