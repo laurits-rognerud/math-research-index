@@ -1,2 +1,56 @@
-# math-research-index
-Guide to public mathematical notes, proof drafts, verification code and Lean contributions.
+# Mathematical research index
+
+Public manuscripts, source files and verification code by project. These AI-generated notes were prepared in sessions directed by Laurits Nitter Rognerud. These drafts are unrefereed. The programs check specific claims or finite cases. See the linked repositories for scope, dependencies, corrections and credits.
+
+[Original Apéry collection](https://github.com/laurits-rognerud/bala-apery-supercongruences) · [Legendre towers](https://github.com/laurits-rognerud/legendre-towers) · [Original OEIS collection](https://github.com/laurits-rognerud/oeis-conjecture-notes)
+
+Individual repositories retain links to the original postings. Moving a paper here does not change its date or establish priority.
+
+## Apéry and Legendre rows
+
+The first-proof claim for Bala’s twelve Apéry congruences was withdrawn. Read the [priority correction](https://github.com/laurits-rognerud/bala-apery-supercongruences#priority). For the higher Legendre towers, start with the [separate paper](https://github.com/laurits-rognerud/legendre-towers) and its discussion of the prime 5.
+
+| Topic | Paper and supporting files |
+| :--- | :--- |
+| [Bala’s twelve Apéry congruences · higher levels](https://github.com/laurits-rognerud/bala-apery-supercongruences) | [PDF](https://github.com/laurits-rognerud/bala-apery-supercongruences/blob/main/legendre-and-apery/apery_adjacent_defects.pdf) · [TeX](https://github.com/laurits-rognerud/bala-apery-supercongruences/blob/main/legendre-and-apery/apery_adjacent_defects.tex) · [Defects](https://github.com/laurits-rognerud/bala-apery-supercongruences/blob/main/legendre-and-apery/check_apery_defects.py) · [Vector](https://github.com/laurits-rognerud/bala-apery-supercongruences/blob/main/legendre-and-apery/check_vector.py) · [Independent](https://github.com/laurits-rognerud/bala-apery-supercongruences/blob/main/legendre-and-apery/independent_check.py) |
+| [Bala’s twelve Apéry congruences · prime level](https://github.com/laurits-rognerud/bala-apery-supercongruences) | [PDF](https://github.com/laurits-rognerud/bala-apery-supercongruences/blob/main/legendre-and-apery/prime_level.pdf) · [TeX](https://github.com/laurits-rognerud/bala-apery-supercongruences/blob/main/legendre-and-apery/prime_level.tex) · [Checks](https://github.com/laurits-rognerud/bala-apery-supercongruences/blob/main/legendre-and-apery/check_prime_level.py) |
+| [Four adjacent Apéry numbers at powers of three](https://github.com/laurits-rognerud/bala-apery-supercongruences) | [PDF](https://github.com/laurits-rognerud/bala-apery-supercongruences/blob/main/legendre-and-apery/apery_three.pdf) · [TeX](https://github.com/laurits-rognerud/bala-apery-supercongruences/blob/main/legendre-and-apery/apery_three.tex) · [Checks](https://github.com/laurits-rognerud/bala-apery-supercongruences/blob/main/legendre-and-apery/check_apery_three.py) |
+| [Legendre rows and diagonals](https://github.com/laurits-rognerud/legendre-row-scaling) | [PDF](https://github.com/laurits-rognerud/legendre-row-scaling/blob/main/bala_supercongruences.pdf) · [TeX](https://github.com/laurits-rognerud/legendre-row-scaling/blob/main/bala_supercongruences.tex) · [Checks](https://github.com/laurits-rognerud/legendre-row-scaling/blob/main/check_bala.py) |
+| [Higher Legendre towers · full precision](https://github.com/laurits-rognerud/legendre-towers) | [PDF](https://github.com/laurits-rognerud/legendre-towers/blob/main/legendre_towers.pdf) · [TeX](https://github.com/laurits-rognerud/legendre-towers/blob/main/legendre_towers.tex) · [Checks](https://github.com/laurits-rognerud/legendre-towers/blob/main/check_legendre_towers.py) |
+| [Leading defect in higher towers · preliminary note](https://github.com/laurits-rognerud/bala-apery-supercongruences) | [PDF](https://github.com/laurits-rognerud/bala-apery-supercongruences/blob/main/legendre-and-apery/bala_higher_levels.pdf) · [TeX](https://github.com/laurits-rognerud/bala-apery-supercongruences/blob/main/legendre-and-apery/bala_higher_levels.tex) |
+
+## Graph theory and discrete geometry
+
+| Topic | Paper and supporting files |
+| :--- | :--- |
+| [Regular induced subgraphs of prescribed order](https://github.com/laurits-rognerud/regular-induced-subgraphs) | [PDF](https://github.com/laurits-rognerud/regular-induced-subgraphs/blob/main/regular_subgraphs.pdf) · [TeX](https://github.com/laurits-rognerud/regular-induced-subgraphs/blob/main/regular_subgraphs.tex) · [Templates](https://github.com/laurits-rognerud/regular-induced-subgraphs/blob/main/check_templates.py) |
+| [Five-point orchard problem](https://github.com/laurits-rognerud/five-point-orchard) | [PDF](https://github.com/laurits-rognerud/five-point-orchard/blob/main/Five_Point_Orchard.pdf) · [TeX](https://github.com/laurits-rognerud/five-point-orchard/blob/main/Five_Point_Orchard.tex) · [22 points](https://github.com/laurits-rognerud/five-point-orchard/blob/main/verify_orchard22.py) · [23 points](https://github.com/laurits-rognerud/five-point-orchard/blob/main/verify_orchard23.py) |
+| [Distinct unions · Erdős #643](https://github.com/laurits-rognerud/erdos-643-distinct-unions) | [PDF](https://github.com/laurits-rognerud/erdos-643-distinct-unions/blob/main/Distinct_Unions.pdf) · [TeX](https://github.com/laurits-rognerud/erdos-643-distinct-unions/blob/main/Distinct_Unions.tex) · [Search](https://github.com/laurits-rognerud/erdos-643-distinct-unions/blob/main/finite_verify.cpp) · [Method](https://github.com/laurits-rognerud/erdos-643-distinct-unions/blob/main/finite_verification.md) |
+
+## Arithmetic progressions
+
+| Topic | Paper and supporting files |
+| :--- | :--- |
+| [Exact hitting numbers near the square-root scale](https://github.com/laurits-rognerud/progression-hitting-sets) | [PDF](https://github.com/laurits-rognerud/progression-hitting-sets/blob/main/near_square.pdf) · [TeX](https://github.com/laurits-rognerud/progression-hitting-sets/blob/main/near_square.tex) |
+| [Counting minimum hitting sets](https://github.com/laurits-rognerud/progression-hitting-sets) | [PDF](https://github.com/laurits-rognerud/progression-hitting-sets/blob/main/counting.pdf) · [TeX](https://github.com/laurits-rognerud/progression-hitting-sets/blob/main/counting.tex) · [Counts](https://github.com/laurits-rognerud/progression-hitting-sets/blob/main/count_transversals.py) |
+| [Finite sets and mixed van der Waerden numbers](https://github.com/laurits-rognerud/progression-hitting-sets) | [PDF](https://github.com/laurits-rognerud/progression-hitting-sets/blob/main/finite.pdf) · [TeX](https://github.com/laurits-rognerud/progression-hitting-sets/blob/main/finite.tex) · [Solver](https://github.com/laurits-rognerud/progression-hitting-sets/blob/main/check_mixed.cpp) · [Tests](https://github.com/laurits-rognerud/progression-hitting-sets/blob/main/verify_small.py) |
+| [Mixed van der Waerden numbers below the diagonal](https://github.com/laurits-rognerud/progression-hitting-sets) | [PDF](https://github.com/laurits-rognerud/progression-hitting-sets/blob/main/subdiagonal/Subdiagonal_Thresholds.pdf) · [TeX](https://github.com/laurits-rognerud/progression-hitting-sets/blob/main/subdiagonal/Subdiagonal_Thresholds.tex) · [Checks](https://github.com/laurits-rognerud/progression-hitting-sets/blob/main/subdiagonal/verify_small.py) |
+| [Finite witnesses · Erdős #142](https://github.com/laurits-rognerud/progression-hitting-sets) | [Notes](https://github.com/laurits-rognerud/progression-hitting-sets/blob/main/notes.md) · [Data](https://github.com/laurits-rognerud/progression-hitting-sets/blob/main/witnesses.json) · [Checker](https://github.com/laurits-rognerud/progression-hitting-sets/blob/main/verify_witnesses.py) |
+
+## Unitary perfect numbers
+
+| Topic | Paper and supporting files |
+| :--- | :--- |
+| [Unitary perfect numbers · Erdős #1052](https://github.com/laurits-rognerud/erdos-1052-unitary-perfect) | [PDF](https://github.com/laurits-rognerud/erdos-1052-unitary-perfect/blob/main/Erdos_1052_Unitary_Perfect_Numbers.pdf) · [TeX](https://github.com/laurits-rognerud/erdos-1052-unitary-perfect/blob/main/Erdos_1052_Unitary_Perfect_Numbers.tex) · [Instructions](https://github.com/laurits-rognerud/erdos-1052-unitary-perfect/blob/main/REPRODUCTION.md) · [Total size](https://github.com/laurits-rognerud/erdos-1052-unitary-perfect/blob/main/check_total_size.py) · [Odd bases](https://github.com/laurits-rognerud/erdos-1052-unitary-perfect/blob/main/check_eleven.py) |
+
+## OEIS notes
+
+| Topic | Paper and supporting files |
+| :--- | :--- |
+| [Bala’s rational corrections to ζ(4) · A013662](https://github.com/laurits-rognerud/bala-zeta4-corrections) | [PDF](https://github.com/laurits-rognerud/bala-zeta4-corrections/blob/main/bala_zeta4.pdf) · [TeX](https://github.com/laurits-rognerud/bala-zeta4-corrections/blob/main/bala_zeta4.tex) · [Checks](https://github.com/laurits-rognerud/bala-zeta4-corrections/blob/main/check_zeta4.py) |
+| [Hanna’s constants · A101785 and A101786](https://github.com/laurits-rognerud/oeis-conjecture-notes) | [PDF](https://github.com/laurits-rognerud/oeis-conjecture-notes/blob/main/hanna-asymptotic-constants/hanna_constants.pdf) · [TeX](https://github.com/laurits-rognerud/oeis-conjecture-notes/blob/main/hanna-asymptotic-constants/hanna_constants.tex) · [Checks](https://github.com/laurits-rognerud/oeis-conjecture-notes/blob/main/hanna-asymptotic-constants/check_hanna.py) |
+| [Inventory triangle row sums · A402613](https://github.com/laurits-rognerud/oeis-conjecture-notes) | [PDF](https://github.com/laurits-rognerud/oeis-conjecture-notes/blob/main/inventory-row-sums/inventory_rows.pdf) · [TeX](https://github.com/laurits-rognerud/oeis-conjecture-notes/blob/main/inventory-row-sums/inventory_rows.tex) · [Checks](https://github.com/laurits-rognerud/oeis-conjecture-notes/blob/main/inventory-row-sums/check_inventory.py) |
+
+## Lean contributions
+
+Bala’s A364118 in Open Math Agents · [Reduction · 1 Dec 2026](https://github.com/lefttosolve2/open-math-agents/pull/110409) · [Two lemmas · 4 Dec 2026](https://github.com/lefttosolve2/open-math-agents/pull/175989). These links identify the contributions to the larger formalization.
