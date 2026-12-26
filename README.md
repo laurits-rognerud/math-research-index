@@ -1,14 +1,24 @@
 # Mathematical research index
 
-**Updated 26 December 2026** · 18 PDF manuscripts and notes, a finite witness collection and two merged Lean pull requests. Several papers address the same question.
+**Updated 26 December 2026** · A standalone Lean proof with a four-page guide, 18 PDF manuscripts and notes, a finite witness collection and two merged Lean pull requests. Several papers address the same question.
 
-[Spectral geometry](#spectral-geometry) · [Apéry and Legendre rows](#apéry-and-legendre-rows) · [Graphs and geometry](#graph-theory-and-discrete-geometry) · [Progressions](#arithmetic-progressions) · [Unitary perfect numbers](#unitary-perfect-numbers) · [OEIS](#oeis-notes) · [Lean](#lean-contributions)
+[Convex geometry](#convex-geometry) · [Spectral geometry](#spectral-geometry) · [Apéry and Legendre rows](#apéry-and-legendre-rows) · [Graphs and geometry](#graph-theory-and-discrete-geometry) · [Progressions](#arithmetic-progressions) · [Unitary perfect numbers](#unitary-perfect-numbers) · [OEIS](#oeis-notes) · [Lean](#lean-contributions)
 
 These AI-generated notes were prepared in sessions directed by Laurits Nitter Rognerud. These drafts are unrefereed. The programs check specific claims or finite cases. See the linked repositories for scope, dependencies, corrections and credits.
 
 [Original Apéry collection](https://github.com/laurits-rognerud/bala-apery-supercongruences) · [Legendre towers](https://github.com/laurits-rognerud/legendre-towers) · [Original OEIS collection](https://github.com/laurits-rognerud/oeis-conjecture-notes)
 
 Individual repositories retain links to the original postings. Moving a paper here does not change its date or establish priority.
+
+## Convex geometry
+
+**[Steiner’s icosahedral conjecture in Lean](https://github.com/laurits-rognerud/steiner-icosahedron)** · [Release v1.0.0](https://github.com/laurits-rognerud/steiner-icosahedron/releases/tag/v1.0.0) · 26 December 2026
+
+At fixed positive surface area, the regular icosahedron uniquely maximizes volume up to isometry among compact convex sets in three dimensions with at most twelve extreme points. The proof also gives the fixed-volume minimum. The competitor class is defined by the number of extreme points. A bound on the number of faces alone gives a different problem.
+
+[Four-page guide](https://github.com/laurits-rognerud/steiner-icosahedron/blob/v1.0.0/docs/Steiner-Twelve-Guide.pdf) · [Standalone statement](https://github.com/laurits-rognerud/steiner-icosahedron/blob/v1.0.0/proof/HistoricQuestion.lean) · [Lean proof](https://github.com/laurits-rognerud/steiner-icosahedron/blob/v1.0.0/proof/HistoricAnswer.lean) · [Rebuild record](https://github.com/laurits-rognerud/steiner-icosahedron/blob/v1.0.0/verification/Steiner-Rebuild-Check.txt) · [Proof export](https://github.com/laurits-rognerud/steiner-icosahedron/releases/download/v1.0.0/Steiner-Proof-Export.zip)
+
+The source rebuild reproduced both export hashes. The recorded checks used Lean 4.35.0 and Nanoda 0.4.19. The AI-generated, human-directed proof is unrefereed.
 
 ## Apéry and Legendre rows
 
