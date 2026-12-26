@@ -1,12 +1,18 @@
 # Mathematical research index
 
-Public manuscripts, source files and verification code by project. These AI-generated notes were prepared in sessions directed by Laurits Nitter Rognerud. These drafts are unrefereed. The programs check specific claims or finite cases. See the linked repositories for scope, dependencies, corrections and credits.
+**Updated 26 December 2026** · 18 PDF manuscripts and notes, a finite witness collection and two merged Lean pull requests. Several papers address the same question.
+
+[Spectral geometry](#spectral-geometry) · [Apéry and Legendre rows](#apéry-and-legendre-rows) · [Graphs and geometry](#graph-theory-and-discrete-geometry) · [Progressions](#arithmetic-progressions) · [Unitary perfect numbers](#unitary-perfect-numbers) · [OEIS](#oeis-notes) · [Lean](#lean-contributions)
+
+These AI-generated notes were prepared in sessions directed by Laurits Nitter Rognerud. These drafts are unrefereed. The programs check specific claims or finite cases. See the linked repositories for scope, dependencies, corrections and credits.
 
 [Original Apéry collection](https://github.com/laurits-rognerud/bala-apery-supercongruences) · [Legendre towers](https://github.com/laurits-rognerud/legendre-towers) · [Original OEIS collection](https://github.com/laurits-rognerud/oeis-conjecture-notes)
 
 Individual repositories retain links to the original postings. Moving a paper here does not change its date or establish priority.
 
 ## Apéry and Legendre rows
+
+**26 December · External numerical check.** In [issue #124](https://github.com/rbajaj5/a183068-supercongruence/issues/124#issuecomment-8086481132), rbajaj5 reported using Codex to recompute the four coordinates from the binomial sums through $5^4$ and $7^3$. The values agreed, including the exceptional scalar $1750$ at $p=5$, $r=1$. The check covers those cases only. The [updated account of the reduction](https://github.com/rbajaj5/a183068-supercongruence/blob/main/related-results/AperyRankOneDefectPacket.md#7-later-work) links both notes and the earlier proofs.
 
 The first-proof claim for Bala’s twelve Apéry congruences was withdrawn. Read the [priority correction](https://github.com/laurits-rognerud/bala-apery-supercongruences#priority). For the higher Legendre towers, start with the [separate paper](https://github.com/laurits-rognerud/legendre-towers) and its discussion of the prime 5.
 
@@ -21,11 +27,15 @@ The first-proof claim for Bala’s twelve Apéry congruences was withdrawn. Read
 
 ## Spectral geometry
 
+[Version 2 · 22 December](https://github.com/laurits-rognerud/clamped-rectangles/releases/tag/v2.0.0) gives a proposed quantitative proof that the square uniquely minimizes the first clamped-plate eigenvalue among fixed-area rectangles. The script bounds the constants and checks the algebra. The functional-analytic steps in equations (3) and (4) still need independent review.
+
 | Topic | Paper and supporting files |
 | :--- | :--- |
 | [The first clamped-plate eigenvalue of a rectangle](https://github.com/laurits-rognerud/clamped-rectangles) | [PDF · v2](https://github.com/laurits-rognerud/clamped-rectangles/blob/main/Clamped-Rectangles-v2.pdf) · [TeX](https://github.com/laurits-rognerud/clamped-rectangles/blob/main/Clamped-Rectangles-v2.tex) · [Checks](https://github.com/laurits-rognerud/clamped-rectangles/blob/main/verify.py) |
 
 ## Graph theory and discrete geometry
+
+The regular-subgraph construction concerns **exactly** the prescribed order. Its checker tests the two finite templates. The orchard programs test configurations on 22 and 23 points. For distinct unions, the search covers triples on 9, 10 and 11 points.
 
 | Topic | Paper and supporting files |
 | :--- | :--- |
@@ -45,11 +55,15 @@ The first-proof claim for Bala’s twelve Apéry congruences was withdrawn. Read
 
 ## Unitary perfect numbers
 
+The paper gives bounds on a possible sixth unitary perfect number. The two searches address different constraints on the whole number and on its components. The paper leaves finiteness open.
+
 | Topic | Paper and supporting files |
 | :--- | :--- |
 | [Unitary perfect numbers · Erdős #1052](https://github.com/laurits-rognerud/erdos-1052-unitary-perfect) | [PDF](https://github.com/laurits-rognerud/erdos-1052-unitary-perfect/blob/main/Erdos_1052_Unitary_Perfect_Numbers.pdf) · [TeX](https://github.com/laurits-rognerud/erdos-1052-unitary-perfect/blob/main/Erdos_1052_Unitary_Perfect_Numbers.tex) · [Instructions](https://github.com/laurits-rognerud/erdos-1052-unitary-perfect/blob/main/REPRODUCTION.md) · [Total size](https://github.com/laurits-rognerud/erdos-1052-unitary-perfect/blob/main/check_total_size.py) · [Odd bases](https://github.com/laurits-rognerud/erdos-1052-unitary-perfect/blob/main/check_eleven.py) |
 
 ## OEIS notes
+
+For A101785, the expression in the Hanna note follows from Kotěšovec’s earlier results. See the [attribution and references](https://github.com/laurits-rognerud/oeis-conjecture-notes#hannas-sequences-a101785-and-a101786). For the ζ(4) note the numerical error checks run through index 15. The all-index argument needs separate review.
 
 | Topic | Paper and supporting files |
 | :--- | :--- |
