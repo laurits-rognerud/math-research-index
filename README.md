@@ -1,6 +1,6 @@
 # Mathematical research index
 
-**Updated 26 December 2026** · A standalone Lean proof with a four-page guide, 18 PDF manuscripts and notes, a finite witness collection and two merged Lean pull requests. Several papers address the same question.
+**Updated 28 December 2026** · Lean proofs, mathematical manuscripts and notes, finite witnesses and merged Lean contributions. Several papers address the same question.
 
 [Convex geometry](#convex-geometry) · [Spectral geometry](#spectral-geometry) · [Apéry and Legendre rows](#apéry-and-legendre-rows) · [Graphs and geometry](#graph-theory-and-discrete-geometry) · [Progressions](#arithmetic-progressions) · [Unitary perfect numbers](#unitary-perfect-numbers) · [OEIS](#oeis-notes) · [Lean](#lean-contributions)
 
@@ -36,6 +36,10 @@ The first-proof claim for Bala’s twelve Apéry congruences was withdrawn. Read
 | [Leading defect in higher towers · preliminary note](https://github.com/laurits-rognerud/bala-apery-supercongruences) | [PDF](https://github.com/laurits-rognerud/bala-apery-supercongruences/blob/main/legendre-and-apery/bala_higher_levels.pdf) · [TeX](https://github.com/laurits-rognerud/bala-apery-supercongruences/blob/main/legendre-and-apery/bala_higher_levels.tex) |
 
 ## Spectral geometry
+
+**28 December · Clamped-plate generalizations.** [Start here](https://github.com/laurits-rognerud/clamped-rectangles/tree/fc4788e24f58a186d4a9ef127312868a44afef61/generalizations) · [Dated priority and related work](https://github.com/laurits-rognerud/clamped-rectangles/tree/fc4788e24f58a186d4a9ef127312868a44afef61/generalizations/PRIORITY.md). The square among rectangles and all parallelograms, and the cube among orthogonal boxes in every dimension, have a complete Lean formalization of minimality and shape equality with a quantitative box bound. The sharp arbitrary-parallelotope inequality has an unrefereed complete manuscript proposal; a weaker trace comparison and the sharp coefficient are proved in Lean, but the full arbitrary-shear target is not yet formalized. Additional box, anisotropic planar, tension/product and asymptotic drafts are included. The original rectangle release and chronology are unchanged.
+
+[Three-page proof](https://github.com/laurits-rognerud/clamped-rectangles/tree/fc4788e24f58a186d4a9ef127312868a44afef61/generalizations/reading/formal-minima.pdf) · [Complete Lean package](https://github.com/laurits-rognerud/clamped-rectangles/tree/fc4788e24f58a186d4a9ef127312868a44afef61/generalizations/packages/formal-minima.zip) · [Sharp parallelotope draft 5](https://github.com/laurits-rognerud/clamped-rectangles/tree/fc4788e24f58a186d4a9ef127312868a44afef61/generalizations/reading/sharp-parallelotopes.pdf) · [Partial stronger Lean package](https://github.com/laurits-rognerud/clamped-rectangles/tree/fc4788e24f58a186d4a9ef127312868a44afef61/generalizations/packages/formal-trace.zip). The collection contains editable sources, checks and reproduction instructions. No worldwide priority or human peer-review claim is made.
 
 [Version 2 · 22 December](https://github.com/laurits-rognerud/clamped-rectangles/releases/tag/v2.0.0) gives a proposed quantitative proof that the square uniquely minimizes the first clamped-plate eigenvalue among fixed-area rectangles. The script bounds the constants and checks the algebra. The functional-analytic steps in equations (3) and (4) still need independent review.
 
